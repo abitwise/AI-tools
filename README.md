@@ -128,6 +128,7 @@ There are many tools available that can be combined and used. I have selected fe
 |[Skybox AI by Blockade Labs](https://www.skyboxai.net/)|Create stunning 360° skybox environments quickly and effortlessly.|
 |[Human Generator](https://generated.photos/human-generator)|Generate realistic photos of humans|
 |[Huggingface](https://huggingface.co/tasks/text-to-image)|Text to image models at Huggingface platform|
+|[Nor Canvas](https://norcanvas.com/)|Hosted infinite-canvas workbench for AI images and short videos.|
 
 ## Video generation
 | Tool | Description |
