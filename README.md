@@ -111,6 +111,7 @@ There are many tools available that can be combined and used. I have selected fe
 |[Huggingface Chat](https://huggingface.co/chat/)|Chatbot with open source models - Llama, Deepseek R1|
 |[T3 chat](https://t3.chat/chat)|Chat with different model - Gemini 2.0 Flash, gpt-4o, o3-mini, claude 3.5 sonnet, DeepSeek V3 & R1|
 |[Groq](https://groq.com/)|Chat with various Open-source AI models, API, possibly the fastest service!|
+|[Seb AI](https://sebaioffical.lovable.app)|Free AI chat, no sign-up, free models + API|
 
 ## Image generation
 | Tool | Description |
