@@ -144,6 +144,7 @@ There are many tools available that can be combined and used. I have selected fe
 |[Klap](https://klap.app/)|Turn videos into viral shorts/tiktok|
 |[Animate Anyone](https://humanaigc.github.io/animate-anyone/)|Animate Anyone: Consistent and Controllable Image-to-Video Synthesis for Character Animation|
 |[Akool](https://akool.com/)|Cutting-Edge Gen AI Platform for Avatar Creation, Marketing, Sales, Film Production, Education, Video Production|
+|[LobbyClip](https://www.lobbyclip.com/)|Paid photo-to-video web app that turns photos of friends, couples or pets into short duo clips.|
 
 ## Audio generation and tools
 | Tool | Description |
