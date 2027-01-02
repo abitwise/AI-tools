@@ -139,6 +139,7 @@ There are many tools available that can be combined and used. I have selected fe
 |[Heygen](https://www.heygen.com/)|Video avatar - produce studio-quality videos in 175 languages without a camera or crew.|
 |[Hailuo AI](https://hailuoai.video/)|Reimagine video creation, unleash your creativity|
 |[Stable Video Diffusion](https://stability.ai/stable-video)|Generate video from image|
+|[GenPlenty](https://genplenty.com/)|Upload a photo, describe camera movement and compare credit estimates across video models.|
 |[Runway](https://runwayml.com/)|Text, Image and Video to Video. Allows to generate 3D object and change perspective of an image|
 |[Moonvalley](https://moonvalley.ai)|Text to cinematic video|
 |[Klap](https://klap.app/)|Turn videos into viral shorts/tiktok|
